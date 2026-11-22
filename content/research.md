@@ -49,7 +49,8 @@ subtitle: "I work on distributed ledger technologies, from protocol-level design
     I study <strong>Decentralized Autonomous Organizations (DAOs)</strong> with a focus on what makes their governance
     sustainable over time. This includes defining on-chain metrics to measure governance health, building
     game-theoretic incentive models for participation, and running empirical analyses on real DAO data to
-    understand why some organizations thrive and others don't.
+    understand why some organizations thrive and others don't. The KPI framework behind this work is published in
+    <a href="https://doi.org/10.1016/j.bcra.2026.100575" target="_blank"><em>Blockchain: Research and Applications</em></a> (2026).
   </p>
   <div class="tag-list">
     <span class="tag">DAOs</span>

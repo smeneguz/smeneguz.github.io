@@ -8,6 +8,22 @@ subtitle: "Recent activities, workshop leadership, conference announcements, and
 <div class="news-item">
   <div class="news-date">Nov 2026</div>
   <div class="news-content">
+    <h3>Journal Article Published in Blockchain: Research and Applications</h3>
+    <div class="news-summary">
+      <a href="https://doi.org/10.1016/j.bcra.2026.100575" target="_blank">"Evaluating DAO Sustainability Through On-Chain Governance Metrics"</a> (with C. Schifanella, V. Gatteschi, G. Destefanis) is now published in <em>Blockchain: Research and Applications</em> (Elsevier), open access under CC BY 4.0. The paper introduces a framework of Key Performance Indicators covering governance efficiency, financial robustness, decentralisation, and community engagement, and applies it to a dataset of real-world DAOs built from on-chain data. Recurring patterns such as low participation and high proposer concentration emerge as risks for long-term viability. It is the journal foundation of my DAO research line: the KPIs defined here are the ones later operationalised in the multi-chain dashboard presented at ICSE FinanSE 2026. <a href="/publications/#peer-reviewed-publications">Publications &rarr;</a>
+    </div>
+    <div class="news-tags">
+      <span class="tag">Publications</span>
+      <span class="tag">Journal</span>
+      <span class="tag">DAO Research</span>
+      <span class="tag">Open Access</span>
+    </div>
+  </div>
+</div>
+
+<div class="news-item">
+  <div class="news-date">Nov 2026</div>
+  <div class="news-content">
     <h3>Speaking at Devcon 8 in Mumbai as an Ethereum Foundation PhD Fellow</h3>
     <div class="news-summary">
       On 5 November I spoke at <strong>Devcon 8</strong> in Mumbai, invited by the Ethereum Foundation as one of the 2026 PhD Fellows. My talk, <a href="https://cfp.devcon.org/devcon8/talk/XQXYLL/" target="_blank"><em>Can Ethereum Give Citizens a Better Deal on Their Energy Data?</em></a>, was a ten-minute lightning talk in the academic sessions on the Lightning Stage, and the first public presentation of my fellowship research. Smart meters, solar panels and home appliances produce data that utilities and platforms control and monetise today. The talk asks when Ethereum can let households keep ownership of that data and earn from it directly, by taking pricing, access and governance decisions out of an operator's hands, and when a centralised platform is still the better option.
@@ -384,7 +400,7 @@ subtitle: "Recent activities, workshop leadership, conference announcements, and
   <div class="news-content">
     <h3>Visiting Researcher at Brunel University London</h3>
     <div class="news-summary">
-      Spent a research period at <a href="https://www.brunel.ac.uk/" target="_blank">Brunel University London</a> working with the software engineering and blockchain group of Prof. Giuseppe Destefanis - a collaboration that led to the DAO sustainability KPIs line of work later presented at ICSE FinanSE 2026.
+      Spent a research period at <a href="https://www.brunel.ac.uk/" target="_blank">Brunel University London</a> working with the software engineering and blockchain group of Prof. Giuseppe Destefanis - a collaboration that led to the DAO sustainability KPIs line of work later presented at ICSE FinanSE 2026 and published in <a href="https://doi.org/10.1016/j.bcra.2026.100575" target="_blank"><em>Blockchain: Research and Applications</em></a>.
     </div>
     <div class="photo-grid photo-grid--single">
       <figure class="photo-card">

@@ -45,6 +45,17 @@ subtitle: "Books, peer-reviewed papers, book chapters, preprints, and theses."
 <h2 class="pub-year">2026</h2>
 
 <div class="pub-item">
+  <div class="pub-title"><a href="https://doi.org/10.1016/j.bcra.2026.100575" target="_blank">Evaluating DAO Sustainability Through On-Chain Governance Metrics</a></div>
+  <div class="pub-authors"><strong>S. Meneguzzo</strong>, C. Schifanella, V. Gatteschi, G. Destefanis</div>
+  <div class="pub-venue">Journal article. Blockchain: Research and Applications (Elsevier), 2026, article 100575. Open access (CC BY 4.0)</div>
+  <div class="pub-links">
+    <a class="pub-link" href="https://doi.org/10.1016/j.bcra.2026.100575" target="_blank">DOI</a>
+    <a class="pub-link" href="https://www.sciencedirect.com/science/article/pii/S2096720926001363" target="_blank">ScienceDirect</a>
+    <a class="pub-link" href="https://arxiv.org/abs/2504.11341" target="_blank">arXiv</a>
+  </div>
+</div>
+
+<div class="pub-item">
   <div class="pub-title"><a href="https://doi.org/10.1109/COMPSAC69091.2026.00308" target="_blank">From Factory Floor to Digital Product Passport: A Dual-Chain NFT Architecture for Automotive Traceability</a></div>
   <div class="pub-authors"><strong>S. Meneguzzo</strong>, A. Mozzato, A. Favenza</div>
   <div class="pub-venue">SESS workshop, IEEE COMPSAC 2026, Madrid, Spain, pp. 2094-2099</div>
@@ -92,15 +103,6 @@ subtitle: "Books, peer-reviewed papers, book chapters, preprints, and theses."
 </div>
 
 <h2 class="pub-year">2025</h2>
-
-<div class="pub-item">
-  <div class="pub-title"><a href="https://arxiv.org/abs/2504.11341" target="_blank">Evaluating DAO Sustainability and Longevity Through On-Chain Governance Metrics</a></div>
-  <div class="pub-authors"><strong>S. Meneguzzo</strong>, C. Schifanella, V. Gatteschi, G. Destefanis</div>
-  <div class="pub-venue">arXiv preprint, 2025 (under journal review)</div>
-  <div class="pub-links">
-    <a class="pub-link" href="https://arxiv.org/abs/2504.11341" target="_blank">arXiv</a>
-  </div>
-</div>
 
 <div class="pub-item">
   <div class="pub-title"><a href="https://doi.org/10.1109/COMPSAC65507.2025.00233" target="_blank">Design and Evaluation of a Sub-8 Second Decentralised Marketplace for Energy Data</a></div>
