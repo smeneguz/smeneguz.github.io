@@ -162,6 +162,26 @@ subtitle: "Conference presentations, invited talks, academic service, and commun
 ## Academic Service
 
 <div class="talk-item">
+  <div class="talk-date">2027</div>
+  <div class="talk-content">
+    <div class="talk-type">Workshop Chair</div>
+    <h3><a href="https://ieeecompsac.computer.org/2027/3rd-ieee-international-workshop-on-blockchain-and-distributed-ledger-technologies-blockdlt-2027/" target="_blank">BlockDLT 2027</a> -- 3rd Edition</h3>
+    <div class="talk-venue">IEEE International Workshop on Blockchain and Distributed Ledger Technologies, at COMPSAC 2027</div>
+    <div class="talk-location">Tokyo, Japan</div>
+  </div>
+</div>
+
+<div class="talk-item">
+  <div class="talk-date">2027</div>
+  <div class="talk-content">
+    <div class="talk-type">Workshop Chair</div>
+    <h3><a href="https://ieeecompsac.computer.org/2027/3rd-ieee-mentorium-workshop/" target="_blank">IEEE Mentorium 2027</a> -- 3rd Edition</h3>
+    <div class="talk-venue">Building Blocks for Early-Career Researchers, at COMPSAC 2027</div>
+    <div class="talk-location">Tokyo, Japan</div>
+  </div>
+</div>
+
+<div class="talk-item">
   <div class="talk-date">2026</div>
   <div class="talk-content">
     <div class="talk-type">Workshop Chair</div>
