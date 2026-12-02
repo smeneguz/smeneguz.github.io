@@ -6,6 +6,25 @@ subtitle: "Recent activities, workshop leadership, conference announcements, and
 ## 2026
 
 <div class="news-item">
+  <div class="news-date">Dec 2026</div>
+  <div class="news-content">
+    <h3>BlockDLT and Mentorium Return at IEEE COMPSAC 2027 in Tokyo</h3>
+    <div class="news-summary">
+      Both workshops I chair are confirmed for <a href="https://ieeecompsac.computer.org/2027/" target="_blank">IEEE COMPSAC 2027</a>, the 51st edition of the conference, in Tokyo, Japan, on July 13-16, 2027. The <a href="https://ieeecompsac.computer.org/2027/3rd-ieee-international-workshop-on-blockchain-and-distributed-ledger-technologies-blockdlt-2027/" target="_blank">3rd IEEE International Workshop on Blockchain and Distributed Ledger Technologies (BlockDLT 2027)</a> reaches its third edition after Toronto 2025 and Madrid 2026. It covers consensus, scalability, smart contracts, privacy and cryptography, and also DLT as trust infrastructure for AI agents, in line with the conference theme <em>Trusted Agentic Ecosystems Engineering for Autonomous Intelligence</em>. The <a href="https://ieeecompsac.computer.org/2027/3rd-ieee-mentorium-workshop/" target="_blank">3rd IEEE Mentorium Workshop: Building Blocks for Early-Career Researchers (Mentorium 2027)</a> continues its mentoring, professional development and networking programme for students, PhD candidates, postdocs and young professionals.
+    </div>
+    <div class="news-summary" style="margin-top:8px;">
+      Workshop papers are due April 15, 2027, with notification on May 1 and camera-ready copies on June 1. Thanks to the BlockDLT program committee, and I look forward to your submissions. <a href="/talks/#academic-service">Academic service &rarr;</a>
+    </div>
+    <div class="news-tags">
+      <span class="tag">Workshop Chair</span>
+      <span class="tag">BlockDLT</span>
+      <span class="tag">Mentorium</span>
+      <span class="tag">IEEE COMPSAC</span>
+    </div>
+  </div>
+</div>
+
+<div class="news-item">
   <div class="news-date">Nov 2026</div>
   <div class="news-content">
     <h3>Journal Article Published in Blockchain: Research and Applications</h3>
