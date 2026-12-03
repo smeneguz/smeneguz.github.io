@@ -164,6 +164,16 @@ subtitle: "Conference presentations, invited talks, academic service, and commun
 <div class="talk-item">
   <div class="talk-date">2027</div>
   <div class="talk-content">
+    <div class="talk-type">Workshop Organiser</div>
+    <h3><a href="https://ieeecompsac.computer.org/2027/ieee-international-workshop-on-trusted-semiconductor-manufacturing-and-testing-tsmt-2027/" target="_blank">TSMT 2027</a> -- Inaugural Edition</h3>
+    <div class="talk-venue">IEEE International Workshop on Trusted Semiconductor Manufacturing and Testing, at COMPSAC 2027</div>
+    <div class="talk-location">Tokyo, Japan</div>
+  </div>
+</div>
+
+<div class="talk-item">
+  <div class="talk-date">2027</div>
+  <div class="talk-content">
     <div class="talk-type">Workshop Chair</div>
     <h3><a href="https://ieeecompsac.computer.org/2027/3rd-ieee-international-workshop-on-blockchain-and-distributed-ledger-technologies-blockdlt-2027/" target="_blank">BlockDLT 2027</a> -- 3rd Edition</h3>
     <div class="talk-venue">IEEE International Workshop on Blockchain and Distributed Ledger Technologies, at COMPSAC 2027</div>

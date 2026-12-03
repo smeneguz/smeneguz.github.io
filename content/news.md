@@ -8,6 +8,28 @@ subtitle: "Recent activities, workshop leadership, conference announcements, and
 <div class="news-item">
   <div class="news-date">Dec 2026</div>
   <div class="news-content">
+    <h3>Launching TSMT 2027: a New IEEE Workshop on Trusted Semiconductor Manufacturing and Testing</h3>
+    <div class="news-summary">
+      I am organising the inaugural <a href="https://ieeecompsac.computer.org/2027/ieee-international-workshop-on-trusted-semiconductor-manufacturing-and-testing-tsmt-2027/" target="_blank">IEEE International Workshop on Trusted Semiconductor Manufacturing and Testing (TSMT 2027)</a> at <a href="https://ieeecompsac.computer.org/2027/" target="_blank">IEEE COMPSAC 2027</a> in Tokyo, July 13-16, 2027. It is the first workshop I bring to COMPSAC from my work as Technology Program Manager in the R&D organisation of <a href="https://www.technoprobe.com/" target="_blank">Technoprobe</a>. It connects my research on trust and distributed systems with the industrial reality of wafer probing and semiconductor testing.
+    </div>
+    <div class="news-summary" style="margin-top:8px;">
+      AI accelerators, chiplets, advanced packaging and increasingly autonomous fabs are changing how chips are manufactured and tested. TSMT brings together researchers, semiconductor manufacturers, test engineers, AI experts, EDA developers and industry practitioners to share results and industrial experience across manufacturing, packaging, wafer probing and testing. In line with the conference theme, <em>Trusted Agentic Ecosystems Engineering for Autonomous Intelligence</em>, it asks how trusted AI, digital twins and agentic systems can improve yield, reliability and traceability. Topics include wafer testing and probe cards, Automated Test Equipment, yield optimisation and failure analysis, AI-assisted test development, digital twins for fabs and test cells, advanced packaging and chiplets, hardware security, supply-chain traceability, blockchain for semiconductor ecosystems, and sustainability in semiconductor production.
+    </div>
+    <div class="news-summary" style="margin-top:8px;">
+      Workshop papers are due April 15, 2027, with notification on May 1 and camera-ready copies on June 1. Contributions from both academia and industry are very welcome. <a href="/talks/#academic-service">Academic service &rarr;</a>
+    </div>
+    <div class="news-tags">
+      <span class="tag">Workshop Organiser</span>
+      <span class="tag">TSMT</span>
+      <span class="tag">Semiconductors</span>
+      <span class="tag">IEEE COMPSAC</span>
+    </div>
+  </div>
+</div>
+
+<div class="news-item">
+  <div class="news-date">Dec 2026</div>
+  <div class="news-content">
     <h3>BlockDLT and Mentorium Return at IEEE COMPSAC 2027 in Tokyo</h3>
     <div class="news-summary">
       Both workshops I chair are confirmed for <a href="https://ieeecompsac.computer.org/2027/" target="_blank">IEEE COMPSAC 2027</a>, the 51st edition of the conference, in Tokyo, Japan, on July 13-16, 2027. The <a href="https://ieeecompsac.computer.org/2027/3rd-ieee-international-workshop-on-blockchain-and-distributed-ledger-technologies-blockdlt-2027/" target="_blank">3rd IEEE International Workshop on Blockchain and Distributed Ledger Technologies (BlockDLT 2027)</a> reaches its third edition after Toronto 2025 and Madrid 2026. It covers consensus, scalability, smart contracts, privacy and cryptography, and also DLT as trust infrastructure for AI agents, in line with the conference theme <em>Trusted Agentic Ecosystems Engineering for Autonomous Intelligence</em>. The <a href="https://ieeecompsac.computer.org/2027/3rd-ieee-mentorium-workshop/" target="_blank">3rd IEEE Mentorium Workshop: Building Blocks for Early-Career Researchers (Mentorium 2027)</a> continues its mentoring, professional development and networking programme for students, PhD candidates, postdocs and young professionals.
