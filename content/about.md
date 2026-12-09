@@ -5,7 +5,7 @@ subtitle: "Technology program manager, blockchain researcher, and community orga
 
 ## Bio
 
-I am a **Technology Program Manager** in the R&D organisation of [Technoprobe](https://www.technoprobe.com/), a global leader in probe cards for wafer-level semiconductor testing, where I coordinate R&D technology programs from initiation to closure.
+I am a **Technology Program Manager** in the R&D organisation of [Technoprobe](https://www.technoprobe.com/), a global leader in probe cards for wafer-level semiconductor testing, where I coordinate R&D technology programs from initiation to closure. Alongside this, I contribute to an early-stage internal initiative on how AI can be adopted in R&D and in the semiconductor testing industry.
 
 I hold a PhD in **Blockchain and Distributed Ledger Technologies** from the [National PhD Program ISAS](https://isas.unicam.it/dni/blockchain-and-DLT) (University of Camerino / University of Turin), defended in June 2026. I continue my research as the grantee of an **[Ethereum Foundation](https://esp.ethereum.foundation/) PhD Fellowship (2026)**, studying economic models for citizen-controlled energy data markets on Ethereum, in collaboration with the [Department of Computer Science, University of Turin](https://www.di.unito.it/do/home.pl). [Links Foundation](https://linksfoundation.com/en/), where I was a blockchain researcher from 2022 to 2026, stays involved as an advisor to the project.
 
@@ -91,6 +91,7 @@ Outside of work, I organise and curate [TEDxSchio](https://www.ted.com/profiles/
   <span class="tag">Technical Program Management</span>
   <span class="tag">Stakeholder Management</span>
   <span class="tag">R&D Project Coordination</span>
+  <span class="tag">AI Adoption in R&D</span>
   <span class="tag">EU Project Delivery</span>
 </div>
 

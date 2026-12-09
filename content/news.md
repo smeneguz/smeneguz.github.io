@@ -8,6 +8,25 @@ subtitle: "Recent activities, workshop leadership, conference announcements, and
 <div class="news-item">
   <div class="news-date">Dec 2026</div>
   <div class="news-content">
+    <h3>Alongside Program Management at Technoprobe: First Steps on AI Adoption in R&D</h3>
+    <div class="news-summary">
+      Alongside my work as Technology Program Manager in the R&D organisation of <a href="https://www.technoprobe.com/" target="_blank">Technoprobe</a>, I have started contributing to an early-stage internal effort on how AI can be adopted in a useful and responsible way in our R&D work and, more broadly, in the semiconductor testing industry. It is a first step and not a finished programme. The questions on the table today are practical ones: where AI actually helps engineers, which use cases are worth trying first, how to tell whether they work, and what has to be in place before people can trust the results.
+    </div>
+    <div class="news-summary" style="margin-top:8px;">
+      The topic sits close to what I have done so far: translating between engineering teams and business stakeholders, and studying trust in digital systems. It is also the question behind <a href="https://ieeecompsac.computer.org/2027/ieee-international-workshop-on-trusted-semiconductor-manufacturing-and-testing-tsmt-2027/" target="_blank">TSMT 2027</a>, the workshop I am organising at IEEE COMPSAC 2027 on trusted AI in semiconductor manufacturing and testing. <a href="/experience/">Experience &rarr;</a>
+    </div>
+    <div class="news-tags">
+      <span class="tag">Technoprobe</span>
+      <span class="tag">AI Adoption</span>
+      <span class="tag">R&D</span>
+      <span class="tag">Semiconductors</span>
+    </div>
+  </div>
+</div>
+
+<div class="news-item">
+  <div class="news-date">Dec 2026</div>
+  <div class="news-content">
     <h3>Launching TSMT 2027: a New IEEE Workshop on Trusted Semiconductor Manufacturing and Testing</h3>
     <div class="news-summary">
       I am organising the inaugural <a href="https://ieeecompsac.computer.org/2027/ieee-international-workshop-on-trusted-semiconductor-manufacturing-and-testing-tsmt-2027/" target="_blank">IEEE International Workshop on Trusted Semiconductor Manufacturing and Testing (TSMT 2027)</a> at <a href="https://ieeecompsac.computer.org/2027/" target="_blank">IEEE COMPSAC 2027</a> in Tokyo, July 13-16, 2027. It is the first workshop I bring to COMPSAC from my work as Technology Program Manager in the R&D organisation of <a href="https://www.technoprobe.com/" target="_blank">Technoprobe</a>. It connects my research on trust and distributed systems with the industrial reality of wafer probing and semiconductor testing.

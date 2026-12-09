@@ -15,6 +15,7 @@ subtitle: "Work history across R&D program management, research, and software en
     <ul>
       <li>Technology Program Manager in the R&D organisation of Technoprobe, a global leader in the design and manufacturing of probe cards for wafer-level semiconductor testing.</li>
       <li>Coordinate R&D technology programs across their full lifecycle, from initiation to closure, keeping technical objectives aligned with the company's business and technology strategy.</li>
+      <li>Contribute to an early-stage internal initiative exploring how AI can improve R&D work and, more broadly, the semiconductor testing industry.</li>
       <li>Organiser of the <a href="https://ieeecompsac.computer.org/2027/ieee-international-workshop-on-trusted-semiconductor-manufacturing-and-testing-tsmt-2027/" target="_blank">IEEE International Workshop on Trusted Semiconductor Manufacturing and Testing (TSMT 2027)</a> at IEEE COMPSAC 2027, which connects academic research with industrial practice in wafer probing and semiconductor testing.</li>
     </ul>
   </div>
